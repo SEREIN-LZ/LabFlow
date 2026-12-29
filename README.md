@@ -2,7 +2,9 @@
 
 **从论文，到实验台。**
 
-LabFlow 是一个把生物医学论文方法转化为可执行实验方案的本地网页工具。上传论文 PDF 后，它会把文献中的实验参数整理成 SOP，并对照实验室库存、设备与实验周期条件给出本地化建议、风险提示和时间轴。
+LabFlow 是一个把生物医学论文方法转化为可执行实验方案的网页工具，支持本地运行与在线使用。上传论文 PDF 后，它会把文献中的实验参数整理成 SOP，并对照实验室库存、设备与实验周期条件给出本地化建议、风险提示和时间轴。
+
+**线上地址：** <https://labflow.poteto.best>
 
 ![LabFlow 首页](LabFlow/screenshots/final-home.png)
 
@@ -50,6 +52,8 @@ http://127.0.0.1:4174/
 
 仓库包含 `Dockerfile`、`poteto.json` 与 `.dockerignore`，可直接用于 Poteto Dockerfile 构建。镜像会安装 Poppler（提供 `pdftotext`）并在容器内启动 `LabFlow-server`；运行环境需要设置 `ZAI_API_KEY`，并允许出站访问智谱 API。
 
+当前线上版本使用 Poteto 南京区域（`region: nanjing`），固定地址为 <https://labflow.poteto.best>。`poteto.json` 配置了 `/api/health` 健康检查和 `outbound_network: web`。
+
 ## 配置模型
 
 1. 在智谱开放平台创建 API Key：<https://bigmodel.cn/usercenter/proj-mgmt/apikeys>
@@ -61,7 +65,7 @@ http://127.0.0.1:4174/
 
 ## 实现状态
 
-真实 PDF 文本层解析已经接通，但仍是本地原型，不代表生产级精度。模型可能漏掉实验细节或误读单位；所有模型输出都会提示回到原文核实，执行前必须人工复核。
+真实 PDF 文本层解析已经接通，但项目仍处于早期版本，不代表生产级精度。模型可能漏掉实验细节或误读单位；所有模型输出都会提示回到原文核实，执行前必须人工复核。
 
 - 扫描版 PDF 暂不支持 OCR
 - 实验流程图与图表暂未接入视觉模型
