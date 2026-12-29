@@ -46,6 +46,10 @@ Windows 也可以直接双击 `LabFlow-server/start-labflow.cmd`。默认地址�
 http://127.0.0.1:4174/
 ```
 
+## 部署
+
+仓库包含 `Dockerfile`、`poteto.json` 与 `.dockerignore`，可直接用于 Poteto Dockerfile 构建。镜像会安装 Poppler（提供 `pdftotext`）并在容器内启动 `LabFlow-server`；运行环境需要设置 `ZAI_API_KEY`，并允许出站访问智谱 API。
+
 ## 配置模型
 
 1. 在智谱开放平台创建 API Key：<https://bigmodel.cn/usercenter/proj-mgmt/apikeys>

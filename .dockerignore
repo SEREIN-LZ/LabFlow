@@ -1,0 +1,6 @@
+.git
+.poteto
+.env
+**/.env
+**/node_modules
+LabFlow/screenshots

@@ -18,6 +18,7 @@ try {
 }
 
 const PORT = Number(process.env.PORT || 4174);
+const HOST = process.env.HOST || "127.0.0.1";
 const STATIC_ROOT = path.resolve(HERE, "..", "LabFlow");
 const MAX_UPLOAD_BYTES = 30 * 1024 * 1024;
 const MAX_MODEL_CHARS = 180000;
@@ -645,8 +646,9 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, "127.0.0.1", () => {
-  console.log(`LabFlow server: http://127.0.0.1:${PORT}`);
+server.listen(PORT, HOST, () => {
+  const displayHost = HOST === "0.0.0.0" || HOST === "::" ? "127.0.0.1" : HOST;
+  console.log(`LabFlow server: http://${displayHost}:${PORT}`);
   console.log(`Model: ${TEXT_MODEL}`);
   console.log(`API Key: ${API_KEY ? "configured" : "missing"}`);
 });

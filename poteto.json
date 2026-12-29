@@ -1,0 +1,8 @@
+{
+  "runtime": "dockerfile",
+  "target": "preview",
+  "sleep": true,
+  "port": 8080,
+  "health_check": "/api/health",
+  "outbound_network": "web"
+}
