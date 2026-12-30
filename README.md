@@ -4,7 +4,7 @@
 
 LabFlow 是一个把生物医学论文方法转化为可执行实验方案的网页工具，支持本地运行与在线使用。上传论文 PDF 后，它会把文献中的实验参数整理成 SOP，并对照实验室库存、设备与实验周期条件给出本地化建议、风险提示和时间轴。
 
-**线上地址：** <https://labflow.poteto.best>
+**线上地址：** <https://labflow.poteto.best> · **产品介绍页：** <https://labflow.poteto.best/about.html>
 
 ![LabFlow 首页](LabFlow/screenshots/final-home.png)
 
@@ -74,6 +74,7 @@ http://127.0.0.1:4174/
 
 ## 更多文档
 
+- [LabFlow 产品介绍页](LabFlow/about.html)
 - [LabFlow 前端说明](LabFlow/README.md)
 - [LabFlow-server 说明](LabFlow-server/README.md)
 

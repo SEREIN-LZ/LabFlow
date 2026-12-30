@@ -27,6 +27,8 @@ http://127.0.0.1:4174/
 
 最终界面：[首页](screenshots/final-home.png) · [方案页](screenshots/final-result.png) · [真实 PDF 解析结果](screenshots/real-upload-result-final.png) · [本地解析历史](screenshots/home-history.png) · [移动端](screenshots/final-mobile.png)
 
+产品介绍页：[about.html](about.html)
+
 打印/PDF 文档：[示例报告](screenshots/labflow-report-sample.pdf) · [第 1 页](screenshots/print-report-page1.png) · [第 2 页](screenshots/print-report-page2.png) · [第 3 页](screenshots/print-report-page3.png)
 
 实验室条件入口：[桌面抽屉](screenshots/final-lab-drawer.png) · [设备目录](screenshots/final-lab-equipment.png) · [条件应用后的方案](screenshots/final-lab-applied.png) · [设备与周期限制示例](screenshots/final-lab-conditions.png) · [移动端抽屉](screenshots/final-mobile-drawer.png)
